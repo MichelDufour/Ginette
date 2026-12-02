@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-30",
+ "mis_a_jour": "2026-12-02",
  "jours": {
   "2026-10-27": "Naissance de Ginette Pantoufle : une pantoufle rose, un compte X, et déjà peur de tout.",
   "2026-10-28": "Réal s'installe dans sa chaise inclinable, Ginette fait des cauchemars d'Halloween et la chaise vide du sommet l'inquiète. Vice City le 19 novembre, déjà encerclé en rouge.",
@@ -32,7 +32,8 @@
   "2026-11-27": "Vendredi fou de jouets pis d'adoption : Ginette renvoie au père Noël son jouet qui jase tout seul depuis 1987, Réal dans son casque de gamer, pendant que Réal, suce à la bouche, supplie Lise de l'adopter pour deux actions SpaceX. Lise a dit non. Deux fois.",
   "2026-11-28": "Samedi de frais, de poutine pis de balounes : Ginette facture 40 $ de « traitement » à Réal pour laver ses bas, envoie sa poutine du dépanneur rester sur la Terre pendant que celle de Lise part dans l'espace, et barre la porte pour un titre de TVA que Réal crève à la fourchette à fondue, avant d'aller attendre les Expos devant le Stade, sur sa chaise, gant à la main.",
   "2026-11-29": "Dimanche de glitch pis de noces : Ginette fait 47 squats à la caisse pour doubler ses 12 $ comme dans GTA 6 et récolte un tour de rein, puis fait passer la VHS de ses noces de 1987 en HD pour découvrir que Réal regardait la machine à boules pendant le « oui ».",
-  "2026-11-30": "Lundi de bombe pis de sueur : Ginette attache le Père Noël gonflable et Réal, gonflé lui aussi, avant la bombe météo, au cas où ils s'envoleraient vers la Floride, puis sort la vadrouille parce que Réal, contrairement à GTA 6, refuse sa mise à jour contre la sueur éternelle."
+  "2026-11-30": "Lundi de bombe pis de sueur : Ginette attache le Père Noël gonflable et Réal, gonflé lui aussi, avant la bombe météo, au cas où ils s'envoleraient vers la Floride, puis sort la vadrouille parce que Réal, contrairement à GTA 6, refuse sa mise à jour contre la sueur éternelle.",
+  "2026-12-01": "Mardi de contreplaqué : devant les 50 % de droits de douane sur le bois canadien, Réal se bâtit une Floride complète dans la cour (palmier, flamant, soleil, tout en planches), pendant que Ginette se gratte la tête… et lui, les échardes."
  },
  "entrees": [
   {
@@ -1643,6 +1644,17 @@
    "post": "La mise à jour 1.003 de GTA 6 corrige un bug : le joueur restait « en sueur pour toujours ». Réal, mon mari, sue dans sa chaise depuis le 19. Je lui ai dit de se mettre à jour. Lui : « C'est pas un bug, c'est de la concentration. » J'ai sorti la vadrouille. Le correctif 👇 #GTA6",
    "reponse": "Réal l'a téléchargé avant moi. Y dégouttait encore sur l'écran :",
    "source": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "La Floride en contreplaqué",
+   "image": "images/2026-12-01-contreplaque.jpg",
+   "genre": "Caricature",
+   "resume": "Trump taxe le contreplaqué canadien à 50 % ; Réal s'en bâtit une Floride dans la cour enneigée, palmier et soleil compris.",
+   "description": "Les États-Unis imposent 50 % de droits de douane sur le contreplaqué canadien, et des millions de dollars de planches dorment dans les entrepôts de Richmond Plywood, en Colombie-Britannique. Dans la cour enneigée du triplex, par -12 °C, Réal se fait bronzer en chemise hawaïenne sur une chaise longue en contreplaqué, entre un palmier, un flamant et un soleil en planches, à côté d'une pile tamponnée « USA : +50 % » ; Ginette, sur son balcon, en échappe sa camomille.",
+   "post": "Trump a mis 50 % de droits de douane sur le contreplaqué canadien : des millions $ de planches dorment en entrepôt. J'ai eu peur. Réal, mon mari, a vu une aubaine : y s'est bâti une Floride dans la cour. Palmier, flamant, soleil : tout en planches. Les planches 👇 #Trump",
+   "reponse": "Réal me l'a traduit du haut de son palmier en contreplaqué, en se grattant les échardes :",
+   "source": "https://bnnbloomberg.ca/tariffs/2026/12/01/trump-tariffs-leave-millions-of-dollars-in-canadian-plywood-sitting-in-warehouses"
   }
  ]
 }
