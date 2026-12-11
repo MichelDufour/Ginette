@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-09",
+ "mis_a_jour": "2026-12-10",
  "jours": {
   "2026-10-27": "Naissance de Ginette Pantoufle : une pantoufle rose, un compte X, et déjà peur de tout.",
   "2026-10-28": "Réal s'installe dans sa chaise inclinable, Ginette fait des cauchemars d'Halloween et la chaise vide du sommet l'inquiète. Vice City le 19 novembre, déjà encerclé en rouge.",
@@ -36,7 +36,10 @@
   "2026-12-01": "Mardi de contreplaqué : devant les 50 % de droits de douane sur le bois canadien, Réal se bâtit une Floride complète dans la cour (palmier, flamant, soleil, tout en planches), pendant que Ginette se gratte la tête… et lui, les échardes.",
   "2026-12-02": "Mercredi de tapis pis de brouillard : Ginette piétine allègrement le paillasson à l'effigie de Réal pendant que Trump a un tapis où on ne marche pas, puis boycotte même le brouillard de la Floride inventée de GTA 6.",
   "2026-12-03": "Jeudi d'âge, de rouille pis de vidanges : Spotify donne 14 ans à Réal et 97 à Ginette, la minivan bâchée ne trouve aucun Américain pour la vouloir, et Ginette offre à la police un Réal coupable de poubelles pas sorties.",
-  "2026-12-04": "Vendredi en concert : Ginette réclame 16 millions pour chanter dans sa brosse à cheveux, comme les tounes de GTA 6, pendant que Réal, mon mari, offre 20 $ comptant pour acheter le silence."
+  "2026-12-04": "Vendredi en concert : Ginette réclame 16 millions pour chanter dans sa brosse à cheveux, comme les tounes de GTA 6, pendant que Réal, mon mari, offre 20 $ comptant pour acheter le silence.",
+  "2026-12-08": "Mardi de ronflements : l'IA diagnostique le roulement de roue arrière de Réal, mon mari, qui finit sur le lift du garage jeudi pendant que Ginette pense à lui faire changer l'huile.",
+  "2026-12-09": "Mercredi de pizza pirate : DoorDash se fait siphonner 273 millions d'adresses, Réal félicite le pirate qui livre au sous-sol et Ginette, elle, déménage… en pantoufles.",
+  "2026-12-10": "Jeudi de deuil pis de manette : Réal pleure les vieilles voix de ChatGPT casque sur les oreilles, puis réquisitionne le salon pour les Game Awards pendant que l'émission de Ginette part en fumée."
  },
  "entrees": [
   {
@@ -1724,6 +1727,50 @@
    "post": "Rockstar aurait payé de 11 à 16 millions $ US juste pour les chansons déjà connues de GTA 6, plus de 800 tounes! Moi, je chante gratis dans la maison depuis 1987. Réal, mon mari, offre de me payer aussi : 20 $ pour que j'arrête. Je monte à 16 millions. La facture 👇 #GTA6 #GTAVI",
    "reponse": "Pour Lise qui pense que je chante bien : lis ça, pis rappelle-moi pas :",
    "source": "https://www.destructoid.com/gta-6-licensed-radio-songs-reportedly-as-much-as-16-million-buy-rights/"
+  },
+  {
+   "date": "2026-12-08",
+   "titre": "Le roulement de Réal",
+   "image": "images/2026-12-08-roulement-de-real.jpg",
+   "genre": "Caricature",
+   "resume": "L'IA diagnostique les ronflements de Réal comme un roulement de roue : le voilà sur le pont élévateur du garage.",
+   "description": "Un internaute a fait analyser à une IA un enregistrement de deux minutes du bruit de sa voiture ; elle a trouvé un roulement de roue arrière défectueux, confirmé par un mécanicien. Au garage, Réal ronfle sur le pont élévateur pendant que Ginette montre le diagnostic au mécanicien.",
+   "post": "Un gars a fait écouter à une IA 2 minutes du bruit de son char : roulement de roue arrière fini. Le garagiste a confirmé! J'ai fait écouter les ronflements de Réal, mon mari. Même diagnostic. Y a un rendez-vous jeudi, sur le lift. Le cas du char 👇 #IA",
+   "reponse": "En anglais. J'ai reconnu « car », pour le reste j'ai écouté Réal ronfler :",
+   "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis"
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Livraison de pirates",
+   "image": "images/2026-12-09-pirates.jpg",
+   "genre": "Caricature",
+   "resume": "DoorDash se fait pirater : un pirate livre une pizza au sous-sol, Réal le remercie, Ginette change d'adresse.",
+   "description": "Les données de plus de 273 millions de clients de DoorDash auraient fuité, selon Have I Been Pwned, et les pirates auraient utilisé l'IA. Coupe d'un triplex de nuit : Ginette, bras croisés en haut de l'escalier, regarde Réal, pouce en l'air au sous-sol, pendant qu'un pirate au perroquet tend une boîte à pizza à la fenêtre.",
+   "post": "Texto de Réal, du sous-sol : « Ginette, DoorDash s'est fait pirater : plus de 273 millions de clients, noms, courriels, adresses. » Moi : « Pis? » Lui : « Y savent où livrer la pizza. » Les pirates auraient utilisé l'IA. Réal a mis la preuve 👇 #IA",
+   "reponse": "En anglais, comme les pirates. Réal a traduit « leak » par « robinet » :",
+   "source": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+  },
+  {
+   "date": "2026-12-10",
+   "titre": "Avis de décès",
+   "image": "images/2026-12-10-avis-deces.jpg",
+   "genre": "Caricature",
+   "resume": "Les anciennes voix de ChatGPT s'éteignent le 11 décembre ; Réal, casque sur les oreilles, pleure sa préférée pendant que Ginette lit le faire-part.",
+   "description": "Selon GeeksLands, OpenAI retire le 11 décembre 2026 les anciennes voix de ChatGPT, en même temps que GPT-5 et o3 de son API. Faire-part géant à cadre noir au centre de l'image (« Avis de décès : les anciennes voix de ChatGPT »), haut-parleur couvert de rubans noirs, Réal en larmes sous son casque de jeu et Ginette qui tend un mouchoir, minuscules devant l'affiche.",
+   "post": "AVIS DE DÉCÈS : les anciennes voix de ChatGPT s'éteignent demain, 11 décembre, à la suite d'une mise à jour d'OpenAI. Elles laissent dans le deuil Réal, mon mari, qui jasait avec l'une d'elles chaque soir au sous-sol. Pas de fleurs. Avis 👇 #IA",
+   "reponse": "Lu à la chandelle, un mouchoir dans chaque pantoufle :",
+   "source": "https://geekslands.fr/ia-fin-2026-decembre-geants/"
+  },
+  {
+   "date": "2026-12-10",
+   "titre": "Horaire du salon",
+   "image": "images/2026-12-10-horaire-salon.jpg",
+   "genre": "Caricature",
+   "resume": "Aux Game Awards, GTA 6 est le plus nommé ; Réal réquisitionne le salon et la télé, et l'émission de Ginette saute.",
+   "description": "Les Game Awards ont lieu ce jeudi 10 décembre à Los Angeles, et GTA 6 y est le jeu le plus nommé avec 8 nominations (VGC). Parodie de grille horaire télé : « Ce soir : Game Awards (Réal) » barre tout le reste, y compris « Mon émission (annulée) », pendant que Ginette tient son ruban à bigoudis devant la télé accaparée.",
+   "post": "CE SOIR À LA TÉLÉ : The Game Awards. GTA VI est le plus nommé : 8 nominations. Au salon, Réal, mon mari, a réservé la télé, la chaise pis le silence. Mon émission est annulée : « C'est comme le Super Bowl, Ginette. » Horaire 👇 #GTA6 #GTAVI",
+   "reponse": "Réal m'a prêté la télécommande 30 secondes pour copier ça :",
+   "source": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"
   }
  ]
 }
