@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-10",
+ "mis_a_jour": "2026-12-11",
  "jours": {
   "2026-10-27": "Naissance de Ginette Pantoufle : une pantoufle rose, un compte X, et déjà peur de tout.",
   "2026-10-28": "Réal s'installe dans sa chaise inclinable, Ginette fait des cauchemars d'Halloween et la chaise vide du sommet l'inquiète. Vice City le 19 novembre, déjà encerclé en rouge.",
@@ -39,7 +39,8 @@
   "2026-12-04": "Vendredi en concert : Ginette réclame 16 millions pour chanter dans sa brosse à cheveux, comme les tounes de GTA 6, pendant que Réal, mon mari, offre 20 $ comptant pour acheter le silence.",
   "2026-12-08": "Mardi de ronflements : l'IA diagnostique le roulement de roue arrière de Réal, mon mari, qui finit sur le lift du garage jeudi pendant que Ginette pense à lui faire changer l'huile.",
   "2026-12-09": "Mercredi de pizza pirate : DoorDash se fait siphonner 273 millions d'adresses, Réal félicite le pirate qui livre au sous-sol et Ginette, elle, déménage… en pantoufles.",
-  "2026-12-10": "Jeudi de deuil pis de manette : Réal pleure les vieilles voix de ChatGPT casque sur les oreilles, puis réquisitionne le salon pour les Game Awards pendant que l'émission de Ginette part en fumée."
+  "2026-12-10": "Jeudi de deuil pis de manette : Réal pleure les vieilles voix de ChatGPT casque sur les oreilles, puis réquisitionne le salon pour les Game Awards pendant que l'émission de Ginette part en fumée.",
+  "2026-12-11": "Vendredi de grandes découvertes : Réal fait son discours de gamer sur la table basse pis se fait pêcher du sous-sol à la pizza comme un tigre, pendant que Ginette, sa « mini » attitrée, cherche son bas perdu dans 300 millions d'étoiles."
  },
  "entrees": [
   {
@@ -1771,6 +1772,50 @@
    "post": "CE SOIR À LA TÉLÉ : The Game Awards. GTA VI est le plus nommé : 8 nominations. Au salon, Réal, mon mari, a réservé la télé, la chaise pis le silence. Mon émission est annulée : « C'est comme le Super Bowl, Ginette. » Horaire 👇 #GTA6 #GTAVI",
    "reponse": "Réal m'a prêté la télécommande 30 secondes pour copier ça :",
    "source": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Le discours de la table basse",
+   "image": "images/2026-12-11-discours.jpg",
+   "genre": "Caricature",
+   "resume": "GTA VI rafle le Jeu de l'année ; Réal remercie sa chaise à genoux sur la table basse pendant que Ginette réclame le prix de la meilleure vaisselle.",
+   "description": "Le 10 décembre, GTA VI a remporté 8 prix sur 9 nominations aux Game Awards, dont le Jeu de l'année. Cérémonie dans le salon : Réal, en larmes de joie, brandit un trophée-manette doré sur la table basse sous la banderole « Les prix du salon », tandis que Ginette lève une pancarte « Meilleure vaisselle » à côté d'une pile d'assiettes et que le chat du voisin, carton « Presse », observe l'écran « 8 prix sur 9 ».",
+   "post": "GTA VI a gagné hier le Jeu de l'année, pis 7 autres prix sur 9 nominations. Réal, mon mari, a fait son discours à genoux sur la table basse. En 39 ans, y m'a jamais remerciée. J'ai demandé « Meilleure vaisselle ». Y a dit : « Pas nominée. » Palmarès 👇 #GTA6 #GTAVI",
+   "reponse": "Réal a lu les résultats à voix haute, du haut de la table basse. J'ai tenu l'échelle :",
+   "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "L'appât du sous-sol",
+   "image": "images/2026-12-11-tigre.jpg",
+   "genre": "Caricature",
+   "resume": "Un tigre court depuis 7 jours en Inde ; Ginette, elle, pêche Réal hors du sous-sol avec une pizza au bout d'une perche.",
+   "description": "Au septième jour de traque en Inde, commandos, drones, éléphants et chèvres servent d'appâts pour retrouver le tigre T37, évadé d'un zoo. Vue plongeante dans l'escalier du sous-sol : Ginette tend une pizza au bout d'une perche vers Réal aux yeux de tigre, sous la pancarte « Attention : Réal en liberté ».",
+   "post": "En Inde, un tigre est en cavale depuis 7 jours : commandos, drones, 2 éléphants, des chèvres en appât. Chez nous, Réal, mon mari, est introuvable au sous-sol depuis 1987. Un seul appât marche : la pizza. J'ai commandé. Le tigre 👇, de loin #Insolite",
+   "reponse": "Lu avec des jumelles, au cas où il traverserait l'océan :",
+   "source": "https://www.noovo.info/nouvelles/international/article/tigre-en-cavale-en-inde-la-grande-traque-se-poursuit/"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "300 millions d'étoiles, 1 bas",
+   "image": "images/2026-12-11-roman.jpg",
+   "genre": "Caricature",
+   "resume": "Le télescope Roman photographie 300 millions d'étoiles ; Ginette n'y cherche qu'un bas, que Réal jure être le sien.",
+   "description": "Le 7 décembre, la NASA a dévoilé les premières images du télescope spatial Nancy Grace Roman : environ 300 millions d'étoiles et plus de 10 milliards de pixels pour le cœur de la Voie lactée. Le hublot d'une sécheuse s'ouvre sur le cosmos, où flotte un bas rayé cerclé de rouge ; Ginette l'examine à la loupe pendant que Réal prétend qu'il est à lui.",
+   "post": "La NASA dévoile la 1re photo du télescope Roman : 300 millions d'étoiles, plus de 10 milliards de pixels. J'ai zoomé pour retrouver mon bas gauche, perdu depuis 1998. Zéro bas. Réal, mon mari, jure que c'est le sien. La photo 👇 #Science",
+   "reponse": "Cherché mon bas dans tout l'article. Pas trouvé, mais le reste est beau :",
+   "source": "https://space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Le mini de Réal",
+   "image": "images/2026-12-11-minis.jpg",
+   "genre": "Caricature",
+   "resume": "Google lance des « minis » IA pour les tâches répétitives ; Réal en a déjà un à la maison, Ginette, qui réclame un congé.",
+   "description": "Le 9-10 décembre, Google a présenté les « minis », de petits assistants IA qui prennent en charge des tâches répétitives au travail. Bande dessinée en deux cases : au bureau, deux robots minis ; à la maison, Ginette, badge « Mini » à la ceinture, apporte piles, collation et casque à Réal, affalé dans sa chaise.",
+   "post": "Google lance les « minis » : des petits assistants IA qui prennent en charge les tâches répétitives au travail. Réal, mon mari, en a déjà un à la maison : moi. Piles de la télécommande, collation, casque. Je demande un congé de mini. Mon horaire 👇 #IA",
+   "reponse": "Mon horaire de mini est collé sur le frigo, à côté du lien :",
+   "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/"
   }
  ]
 }
